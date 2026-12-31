@@ -8,10 +8,10 @@
   --text: #f4f2ee;
   --text-2: #a6a9b3;
   --accent: #ff5a1f;
-  --hot: #e0396b;
+  --hot: #e8457a;
   --on-accent: #0b0c10;
-  --heat: linear-gradient(135deg, #ff5a1f, #e0396b);
-  --ramp: linear-gradient(90deg, #37e39f, #b6e35a 25%, #ffc53d 50%, #ff6a2b 75%, #e0396b);
+  --heat: linear-gradient(135deg, #ff5a1f, #e8457a);
+  --ramp: linear-gradient(90deg, #37e39f, #b6e35a 25%, #ffc53d 50%, #ff6a2b 75%, #e8457a);
   --script: system-ui;
   --display: "Bricolage Grotesque", var(--script), system-ui, sans-serif;
   --body: "Space Grotesk", var(--script), system-ui, sans-serif;
@@ -273,7 +273,7 @@ footer .note { margin-bottom: 8px; }
 
 /* Gradients and background positions have no logical form */
 [dir="rtl"] .bar i { background-position: 100% 0; }
-[dir="rtl"] { --ramp: linear-gradient(270deg, #37e39f, #b6e35a 25%, #ffc53d 50%, #ff6a2b 75%, #e0396b); }
+[dir="rtl"] { --ramp: linear-gradient(270deg, #37e39f, #b6e35a 25%, #ffc53d 50%, #ff6a2b 75%, #e8457a); }
 
 @media (max-width: 479px) {
   .cta .btn { width: 100%; }
