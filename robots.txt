@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /gen/
+Disallow: /i18n/
+Disallow: /templates/
+
+Sitemap: https://isaac-frank-cain-tech.github.io/cooked-site/sitemap.xml

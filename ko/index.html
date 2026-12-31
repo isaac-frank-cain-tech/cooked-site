@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COOKED: 내 스크린 타임, 얼마나 익었을까?</title>
+<meta name="description" content="COOKED는 스크린 타임을 100점 만점으로 채점하고 다른 사용자들과 비교해 줘요. Android용.">
+<meta name="theme-color" content="#0b0c10">
+<meta property="og:title" content="COOKED: 내 스크린 타임, 얼마나 익었을까?">
+<meta property="og:description" content="COOKED는 스크린 타임을 100점 만점으로 채점하고 다른 사용자들과 비교해 줘요. Android용.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="COOKED">
+<meta property="og:url" content="https://isaac-frank-cain-tech.github.io/cooked-site/ko/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="he_IL">
+<link rel="canonical" href="https://isaac-frank-cain-tech.github.io/cooked-site/ko/">
+<link rel="alternate" hreflang="en" href="https://isaac-frank-cain-tech.github.io/cooked-site/">
+<link rel="alternate" hreflang="es" href="https://isaac-frank-cain-tech.github.io/cooked-site/es/">
+<link rel="alternate" hreflang="ru" href="https://isaac-frank-cain-tech.github.io/cooked-site/ru/">
+<link rel="alternate" hreflang="fr" href="https://isaac-frank-cain-tech.github.io/cooked-site/fr/">
+<link rel="alternate" hreflang="de" href="https://isaac-frank-cain-tech.github.io/cooked-site/de/">
+<link rel="alternate" hreflang="pt" href="https://isaac-frank-cain-tech.github.io/cooked-site/pt/">
+<link rel="alternate" hreflang="it" href="https://isaac-frank-cain-tech.github.io/cooked-site/it/">
+<link rel="alternate" hreflang="nl" href="https://isaac-frank-cain-tech.github.io/cooked-site/nl/">
+<link rel="alternate" hreflang="pl" href="https://isaac-frank-cain-tech.github.io/cooked-site/pl/">
+<link rel="alternate" hreflang="uk" href="https://isaac-frank-cain-tech.github.io/cooked-site/uk/">
+<link rel="alternate" hreflang="tr" href="https://isaac-frank-cain-tech.github.io/cooked-site/tr/">
+<link rel="alternate" hreflang="ar" href="https://isaac-frank-cain-tech.github.io/cooked-site/ar/">
+<link rel="alternate" hreflang="hi" href="https://isaac-frank-cain-tech.github.io/cooked-site/hi/">
+<link rel="alternate" hreflang="id" href="https://isaac-frank-cain-tech.github.io/cooked-site/id/">
+<link rel="alternate" hreflang="zh" href="https://isaac-frank-cain-tech.github.io/cooked-site/zh/">
+<link rel="alternate" hreflang="ja" href="https://isaac-frank-cain-tech.github.io/cooked-site/ja/">
+<link rel="alternate" hreflang="ko" href="https://isaac-frank-cain-tech.github.io/cooked-site/ko/">
+<link rel="alternate" hreflang="vi" href="https://isaac-frank-cain-tech.github.io/cooked-site/vi/">
+<link rel="alternate" hreflang="th" href="https://isaac-frank-cain-tech.github.io/cooked-site/th/">
+<link rel="alternate" hreflang="he" href="https://isaac-frank-cain-tech.github.io/cooked-site/he/">
+<link rel="alternate" hreflang="x-default" href="https://isaac-frank-cain-tech.github.io/cooked-site/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0c10'/%3E%3Cpath d='M9 23a10 10 0 1 1 14 0' fill='none' stroke='%23ff5a1f' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700..800&amp;family=Space+Grotesk:wght@400..700&amp;family=Noto+Sans+KR:wght@400..800&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,500,1,0&amp;icon_names=download,expand_more,home,leaderboard,local_fire_department,military_tech,person,play_arrow&amp;display=block">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="wrap top">
+<a class="logo" href="./" dir="ltr">COOKED</a>
+<nav aria-label="주 메뉴"><a href="#privacy">개인정보</a><a href="#faq">FAQ</a></nav>
+</header>
+<main id="main">
+<section class="wrap hero">
+<div>
+<h1 style="--longest:6">내 스크린 타임, <em>얼마나 익었을까?</em></h1>
+<p class="lede">어떤 앱을 얼마나 썼는지 Android는 이미 다 적어 두고 있어요. COOKED는 그걸 100점 만점 점수로 바꾸고, 나보다 덜 쓰는 사람이 몇이나 되는지 보여 줘요.</p>
+<div class="cta">
+<!-- PLAY LINK: set play_url in gen/config.json -->
+<a class="btn btn-heat" href="#"><span class="ms" aria-hidden="true">play_arrow</span>Google Play에서 받기</a>
+<!-- APK: put the release build next to this file as cooked.apk -->
+<a class="btn btn-ghost" href="../cooked.apk" download><span class="ms" aria-hidden="true">download</span>APK 다운로드</a>
+</div>
+<p class="fine">무료. Android 8 이상이면 돼요. 계정은 필요 없어요.</p>
+</div>
+<figure class="stage">
+<div class="phone" role="img" aria-label="COOKED 홈 화면. 점수 64, 웰던. 오늘: 4시간 12분. 전체 71%보다 많이 씀. TikTok 2시간 14분, 상위 4%. Instagram 48분, 상위 22%. YouTube 39분, 상위 48%.">
+<div class="status"><span>21:35</span><svg width="26" height="12" viewBox="0 0 26 12" fill="#F4F2EE"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="#F4F2EE" opacity=".5"/><rect x="2" y="2" width="9" height="8" rx="1.5"/><path d="M24 4v4a2 2 0 0 0 0-4z" opacity=".5"/></svg></div>
+<div class="who"><div><b><bdi>Caffeinated Tapir</bdi></b><small>12월 31일 (목)</small></div><div class="disc" style="background:linear-gradient(135deg,#37E39F,#5EDBD2)">CT</div></div>
+<div class="ring">
+<svg viewBox="0 0 220 220" fill="none" stroke-width="18" stroke-linecap="round"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="43" y1="177" x2="177" y2="43"><stop stop-color="#37E39F"/><stop offset=".15" stop-color="#8BE371"/><stop offset=".5" stop-color="#CED950"/><stop offset=".85" stop-color="#FFC53D"/><stop offset="1" stop-color="#FF9233"/></linearGradient></defs><path d="M42.8 177.2a95 95 0 1 1 134.4 0" stroke="#282C36"/><path d="M42.8 177.2a95 95 0 1 1 134.4 0" stroke="url(#g)" pathLength="100" stroke-dasharray="64 100"/></svg>
+<div><strong>64</strong><span>웰던</span></div>
+</div>
+<div class="total"><b><bdi>4시간 12분</bdi><small>오늘</small></b><p>전체 <i>71%</i>보다 많이 씀. 자랑은 아님.</p></div>
+<h2 aria-hidden="true">많이 쓴 앱</h2>
+<div class="app"><div class="tile" style="background:#111">Tk</div><div><b>TikTok</b><div class="bar"><i style="--w:100%;--c:#FF4FA3"></i><bdi>2시간 14분</bdi></div></div><span class="chip" style="background:#FF2D78">상위 4%</span></div>
+<div class="app"><div class="tile" style="background:linear-gradient(45deg,#F9CE34,#EE2A7B 50%,#6228D7)">Ig</div><div><b>Instagram</b><div class="bar"><i style="--w:36%;--c:#FF4FA3"></i><bdi>48분</bdi></div></div><span class="chip" style="background:#FF6A2B">상위 22%</span></div>
+<div class="app"><div class="tile" style="background:#F03">Yt</div><div><b>YouTube</b><div class="bar"><i style="--w:29%;--c:#FF7A3D"></i><bdi>39분</bdi></div></div><span class="chip" style="background:rgba(255,197,61,.16);color:#FFC53D">상위 48%</span></div>
+<div class="dock"><span class="on"><span class="ms" aria-hidden="true">home</span>홈</span><span><span class="ms" aria-hidden="true">military_tech</span>배지</span><span><span class="ms" aria-hidden="true">leaderboard</span>리그</span><span><span class="ms" aria-hidden="true">person</span>MY</span></div>
+</div>
+<figcaption>예시용 폰이에요. 통계상 이 폰보다 멀쩡한 폰이 더 많아요.</figcaption>
+</figure>
+</section>
+
+<section class="wrap section">
+<h2>따지고 싶어지는 숫자</h2>
+<div class="features">
+<article class="feature wide">
+<div><span class="ms" aria-hidden="true">local_fire_department</span>
+<h3>점수는 하나, 굽기는 다섯 단계</h3>
+<p>최근 일주일의 하루 평균으로 계산해요. 하루 네 시간이면 63점쯤 나오고, 앱을 하루 150번 넘게 열면 5점이 더 붙어요. 앱마다 순위가 따로 있어서, 전체로는 ‘레어’인데 남한테 말 안 하는 그 앱에서만 상위 10%일 수도 있어요.</p></div>
+<ol class="scale">
+<li style="--c:#37E39F">자연인 <span>0~20</span></li>
+<li style="--c:#B6E35A">레어 <span>21~40</span></li>
+<li style="--c:#FFC53D">미디엄 <span>41~60</span></li>
+<li style="--c:#FF6A2B">웰던 <span>61~80</span></li>
+<li style="--c:#FF2D78">숯덩이 <span>81~100</span></li>
+</ol>
+</article>
+<article class="feature">
+<div><span class="ms" aria-hidden="true">military_tech</span>
+<h3>배지 열두 개, 대부분은 고발장</h3>
+<p>‘올빼미’는 이번 주 자정 이후에 폰을 한 시간 넘게 봤다는 뜻이에요. ‘바깥바람’은 하루를 통째로 한 시간 미만으로 보내야 하는데, 생각보다 어려워요.</p></div>
+<ul class="orbs">
+<li><span style="--c:#B86CFF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg></span>올빼미</li>
+<li><span style="--c:#FF2D78"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18"/><path d="m8 7 4-4 4 4M8 17l4 4 4-4"/></svg></span>무한 스크롤러</li>
+<li><span style="--c:#FFC53D"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12z"/></svg></span>스피드러너</li>
+<li><span style="--c:#37E39F"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M7 21c0-4.5 1-8.5 3.5-12M12 21V5M17 21c0-4.5-1-8.5-3.5-12"/></svg></span>바깥바람</li>
+</ul>
+</article>
+<article class="feature">
+<div><span class="ms" aria-hidden="true">leaderboard</span>
+<h3>덜 쓸수록 이기는 리그</h3>
+<p>매주 가짜 이름을 쓰는 낯선 사람 최대 29명과 한 조가 돼요. 스크린 타임이 가장 짧은 사람이 이겨요. 수달한테 질 수도 있어요.</p></div>
+<ol class="league">
+<li><span>1</span><span class="disc" style="background:linear-gradient(135deg,#37E39F,#5EDBD2)" aria-hidden="true">SO</span><bdi>Salty Octopus</bdi><time datetime="PT1H28M"><bdi>1시간 28분</bdi></time></li>
+<li><span>10</span><span class="disc" style="background:linear-gradient(135deg,#C6FF4F,#37E39F)" aria-hidden="true">SO</span><bdi>Sleepy Otter</bdi><time datetime="PT3H58M"><bdi>3시간 58분</bdi></time></li>
+<li class="me"><span>11</span><span class="disc" style="background:linear-gradient(135deg,#37E39F,#5EDBD2)" aria-hidden="true">CT</span><span><bdi>Caffeinated Tapir</bdi> <em>나</em></span><time datetime="PT4H5M"><bdi>4시간 5분</bdi></time></li>
+</ol>
+</article>
+</div>
+</section>
+
+<section class="wrap section" id="privacy">
+<h2>앱만 궁금해요. 누군지는 안 궁금해요.</h2>
+<ul class="facts">
+<li><b>모으는 것</b><span>어떤 앱을 썼는지, 얼마나 열어 뒀는지, 몇 번 열었는지, 시간대, 그리고 앱이 만든 무작위 ID.</span></li>
+<li><b>절대 못 보는 것</b><span>메시지, 알림, 연락처, 정확한 위치, 앱 안에서 하는 모든 일.</span></li>
+<li><b>쓰는 곳</b><span>점수와 순위, 리그 등수를 계산하는 데 써요. 광고도 없고 데이터를 팔지도 않아요.</span></li>
+<li><b>남들에게 보이는 것</b><span>같은 리그 사람들은 가짜 이름, 등수, 평균 스크린 타임을 봐요. 앱 목록은 보이지 않아요.</span></li>
+<li><b>없애는 방법</b><span>일별 기록은 90일 뒤에 지워지고, ‘내 데이터 삭제’를 누르면 바로 지워져요. 앱만 지우면 기록은 남으니까 버튼부터 누르세요.</span></li>
+</ul>
+<p class="more"><a href="../privacy.html" hreflang="en">개인정보처리방침 전문 읽기</a></p>
+</section>
+
+<section class="wrap section" id="faq">
+<h2>궁금할 만한 것들</h2>
+<div class="faq">
+<details><summary>iPhone 버전도 있나요?<span class="ms" aria-hidden="true">expand_more</span></summary><p>없어요. 계획도 아직 없고요. Apple은 앱별 사용 시간을 폰 밖으로 보내지 못하게 하는데, 저희가 비교하는 게 바로 그거거든요.</p></details>
+<details><summary>‘사용 기록 액세스’는 왜 필요한가요?<span class="ms" aria-hidden="true">expand_more</span></summary><p>Android는 앱이 얼마나 오래 열려 있었는지 기록해 둬요. 사용 기록 액세스는 COOKED가 그걸 읽게 해 주는 스위치예요. 설정에서 켜고, 끄는 것도 같은 곳에서 해요. 먼저 둘러보고 싶다면 데모 모드에서 가상 인물의 폰을 볼 수 있어요.</p></details>
+<details><summary>정확히 뭐가 업로드되나요?<span class="ms" aria-hidden="true">expand_more</span></summary><p>앱마다, 날마다 패키지 이름(예: com.instagram.android), 열려 있던 시간(초), 연 횟수가 올라가요. 시간대와 무작위 ID도 같이 가요. 첫 업로드에는 지난 7일이 포함될 수 있어요. ‘올빼미’ 같은 배지에 쓰는 시간별 데이터는 폰에만 남아요.</p></details>
+<details><summary>내 데이터는 어떻게 지우나요?<span class="ms" aria-hidden="true">expand_more</span></summary><p>COOKED를 열고 ‘MY’로 가서 ‘내 데이터 삭제’를 누르세요. ID를 아는 건 앱뿐이라서, 앱을 지우기 전에 해야 해요. <a href="../delete.html" hreflang="en">자세한 순서는 여기 있어요</a>.</p></details>
+<details><summary>왜 어떤 숫자에는 ‘추정’이 붙어 있나요?<span class="ms" aria-hidden="true">expand_more</span></summary><p>그 앱의 데이터가 아직 50명도 안 돼서, 저희가 어림잡은 평균 사용량에 기대어 상위 몇 %인지 계산했다는 뜻이에요. 꽤 괜찮은 짐작 정도로 봐 주세요. 진짜 사람이 충분히 모이면 표시가 사라져요.</p></details>
+<details><summary>무료인가요?<span class="ms" aria-hidden="true">expand_more</span></summary><p>네. 광고도 없고 살 것도 없어요. 하룻저녁에 다 만들어서 예산이 불어날 틈이 없었어요.</p></details>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<nav class="links" aria-label="하단 메뉴"><a href="../privacy.html" hreflang="en">개인정보처리방침</a><a href="../terms.html" hreflang="en">이용약관</a><a href="../delete.html" hreflang="en">내 데이터 삭제</a></nav>
+<p class="note">개인정보처리방침, 이용약관, 데이터 삭제 페이지는 영어로만 제공돼요.</p>
+<p>COOKED는 TikTok, Instagram, YouTube를 비롯해 시간을 재는 어떤 앱과도 제휴 관계가 없어요. 각 이름은 해당 소유자의 것이에요.</p>
+<nav class="langs" aria-labelledby="langs">
+<h2 id="langs">언어</h2>
+<ul>
+<li><a href="../en/" hreflang="en" lang="en" dir="ltr" data-locale="en">English</a></li>
+<li><a href="../es/" hreflang="es" lang="es" dir="ltr" data-locale="es">Español</a></li>
+<li><a href="../ru/" hreflang="ru" lang="ru" dir="ltr" data-locale="ru">Русский</a></li>
+<li><a href="../fr/" hreflang="fr" lang="fr" dir="ltr" data-locale="fr">Français</a></li>
+<li><a href="../de/" hreflang="de" lang="de" dir="ltr" data-locale="de">Deutsch</a></li>
+<li><a href="../pt/" hreflang="pt" lang="pt" dir="ltr" data-locale="pt">Português</a></li>
+<li><a href="../it/" hreflang="it" lang="it" dir="ltr" data-locale="it">Italiano</a></li>
+<li><a href="../nl/" hreflang="nl" lang="nl" dir="ltr" data-locale="nl">Nederlands</a></li>
+<li><a href="../pl/" hreflang="pl" lang="pl" dir="ltr" data-locale="pl">Polski</a></li>
+<li><a href="../uk/" hreflang="uk" lang="uk" dir="ltr" data-locale="uk">Українська</a></li>
+<li><a href="../tr/" hreflang="tr" lang="tr" dir="ltr" data-locale="tr">Türkçe</a></li>
+<li><a href="../ar/" hreflang="ar" lang="ar" dir="rtl" data-locale="ar">العربية</a></li>
+<li><a href="../hi/" hreflang="hi" lang="hi" dir="ltr" data-locale="hi">हिन्दी</a></li>
+<li><a href="../id/" hreflang="id" lang="id" dir="ltr" data-locale="id">Bahasa Indonesia</a></li>
+<li><a href="../zh/" hreflang="zh" lang="zh-Hans" dir="ltr" data-locale="zh">中文</a></li>
+<li><a href="../ja/" hreflang="ja" lang="ja" dir="ltr" data-locale="ja">日本語</a></li>
+<li><a href="../ko/" hreflang="ko" lang="ko" dir="ltr" data-locale="ko" aria-current="true">한국어</a></li>
+<li><a href="../vi/" hreflang="vi" lang="vi" dir="ltr" data-locale="vi">Tiếng Việt</a></li>
+<li><a href="../th/" hreflang="th" lang="th" dir="ltr" data-locale="th">ไทย</a></li>
+<li><a href="../he/" hreflang="he" lang="he" dir="rtl" data-locale="he">עברית</a></li>
+</ul>
+</nav>
+</div>
+</footer>
+<script>
+document.querySelector('.langs').addEventListener('click',function(e){
+var a=e.target.closest('[data-locale]');
+if(a)try{localStorage.setItem('locale',a.dataset.locale)}catch(e){}
+});
+</script>
+</body>
+</html>

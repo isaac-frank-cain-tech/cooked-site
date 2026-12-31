@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function(){
+var all=["en","es","ru","fr","de","pt","it","nl","pl","uk","tr","ar","hi","id","zh","ja","ko","vi","th","he"],pick=null;
+function ok(c){return all.indexOf(c)>-1}
+try{pick=localStorage.getItem('locale')}catch(e){}
+if(!ok(pick)){
+pick=(navigator.languages||[navigator.language||'']).map(function(l){
+l=l.toLowerCase().split(/[-_]/)[0];return l==='iw'?'he':l}).filter(ok)[0]||'en';
+try{localStorage.setItem('locale',pick)}catch(e){}
+}
+if(pick!=='en')location.replace(pick+'/'+location.search+location.hash);
+})();
+</script>
+<title>COOKED: how cooked is your screen time?</title>
+<meta name="description" content="COOKED scores your screen time out of 100 and shows how it compares with everyone else using the app. For Android.">
+<meta name="theme-color" content="#0b0c10">
+<meta property="og:title" content="COOKED: how cooked is your screen time?">
+<meta property="og:description" content="COOKED scores your screen time out of 100 and shows how it compares with everyone else using the app. For Android.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="COOKED">
+<meta property="og:url" content="https://isaac-frank-cain-tech.github.io/cooked-site/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="he_IL">
+<link rel="canonical" href="https://isaac-frank-cain-tech.github.io/cooked-site/">
+<link rel="alternate" hreflang="en" href="https://isaac-frank-cain-tech.github.io/cooked-site/">
+<link rel="alternate" hreflang="es" href="https://isaac-frank-cain-tech.github.io/cooked-site/es/">
+<link rel="alternate" hreflang="ru" href="https://isaac-frank-cain-tech.github.io/cooked-site/ru/">
+<link rel="alternate" hreflang="fr" href="https://isaac-frank-cain-tech.github.io/cooked-site/fr/">
+<link rel="alternate" hreflang="de" href="https://isaac-frank-cain-tech.github.io/cooked-site/de/">
+<link rel="alternate" hreflang="pt" href="https://isaac-frank-cain-tech.github.io/cooked-site/pt/">
+<link rel="alternate" hreflang="it" href="https://isaac-frank-cain-tech.github.io/cooked-site/it/">
+<link rel="alternate" hreflang="nl" href="https://isaac-frank-cain-tech.github.io/cooked-site/nl/">
+<link rel="alternate" hreflang="pl" href="https://isaac-frank-cain-tech.github.io/cooked-site/pl/">
+<link rel="alternate" hreflang="uk" href="https://isaac-frank-cain-tech.github.io/cooked-site/uk/">
+<link rel="alternate" hreflang="tr" href="https://isaac-frank-cain-tech.github.io/cooked-site/tr/">
+<link rel="alternate" hreflang="ar" href="https://isaac-frank-cain-tech.github.io/cooked-site/ar/">
+<link rel="alternate" hreflang="hi" href="https://isaac-frank-cain-tech.github.io/cooked-site/hi/">
+<link rel="alternate" hreflang="id" href="https://isaac-frank-cain-tech.github.io/cooked-site/id/">
+<link rel="alternate" hreflang="zh" href="https://isaac-frank-cain-tech.github.io/cooked-site/zh/">
+<link rel="alternate" hreflang="ja" href="https://isaac-frank-cain-tech.github.io/cooked-site/ja/">
+<link rel="alternate" hreflang="ko" href="https://isaac-frank-cain-tech.github.io/cooked-site/ko/">
+<link rel="alternate" hreflang="vi" href="https://isaac-frank-cain-tech.github.io/cooked-site/vi/">
+<link rel="alternate" hreflang="th" href="https://isaac-frank-cain-tech.github.io/cooked-site/th/">
+<link rel="alternate" hreflang="he" href="https://isaac-frank-cain-tech.github.io/cooked-site/he/">
+<link rel="alternate" hreflang="x-default" href="https://isaac-frank-cain-tech.github.io/cooked-site/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0c10'/%3E%3Cpath d='M9 23a10 10 0 1 1 14 0' fill='none' stroke='%23ff5a1f' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700..800&amp;family=Space+Grotesk:wght@400..700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,500,1,0&amp;icon_names=download,expand_more,home,leaderboard,local_fire_department,military_tech,person,play_arrow&amp;display=block">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+<a class="logo" href="./" dir="ltr">COOKED</a>
+<nav aria-label="Main"><a href="#privacy">Privacy</a><a href="#faq">Questions</a></nav>
+</header>
+<main id="main">
+<section class="wrap hero">
+<div>
+<h1 style="--longest:6">How <em>cooked</em> is your screen time?</h1>
+<p class="lede">Android already logs how long you spend in every app. COOKED scores that out of 100 and shows you how many people are doing better.</p>
+<div class="cta">
+<!-- PLAY LINK: set play_url in gen/config.json -->
+<a class="btn btn-heat" href="#"><span class="ms" aria-hidden="true">play_arrow</span>Get it on Google Play</a>
+<!-- APK: put the release build next to this file as cooked.apk -->
+<a class="btn btn-ghost" href="cooked.apk" download><span class="ms" aria-hidden="true">download</span>Download APK</a>
+</div>
+<p class="fine">Free, for Android 8 and up. You don&#x27;t need an account.</p>
+</div>
+<figure class="stage">
+<div class="phone" role="img" aria-label="The COOKED home screen. Score 64, Well done. 4 hours 12 minutes today, more than 71 percent of people. TikTok 2 hours 14 minutes, top 4 percent. Instagram 48 minutes, top 22 percent. YouTube 39 minutes, top 48 percent.">
+<div class="status"><span>21:35</span><svg width="26" height="12" viewBox="0 0 26 12" fill="#F4F2EE"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="#F4F2EE" opacity=".5"/><rect x="2" y="2" width="9" height="8" rx="1.5"/><path d="M24 4v4a2 2 0 0 0 0-4z" opacity=".5"/></svg></div>
+<div class="who"><div><b><bdi>Caffeinated Tapir</bdi></b><small>Thu, Dec 31</small></div><div class="disc" style="background:linear-gradient(135deg,#37E39F,#5EDBD2)">CT</div></div>
+<div class="ring">
+<svg viewBox="0 0 220 220" fill="none" stroke-width="18" stroke-linecap="round"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="43" y1="177" x2="177" y2="43"><stop stop-color="#37E39F"/><stop offset=".15" stop-color="#8BE371"/><stop offset=".5" stop-color="#CED950"/><stop offset=".85" stop-color="#FFC53D"/><stop offset="1" stop-color="#FF9233"/></linearGradient></defs><path d="M42.8 177.2a95 95 0 1 1 134.4 0" stroke="#282C36"/><path d="M42.8 177.2a95 95 0 1 1 134.4 0" stroke="url(#g)" pathLength="100" stroke-dasharray="64 100"/></svg>
+<div><strong>64</strong><span>Well done</span></div>
+</div>
+<div class="total"><b><bdi>4h 12m</bdi><small>today</small></b><p>More than <i>71%</i> of people. Not a flex.</p></div>
+<h2 aria-hidden="true">Top apps</h2>
+<div class="app"><div class="tile" style="background:#111">Tk</div><div><b>TikTok</b><div class="bar"><i style="--w:100%;--c:#FF4FA3"></i><bdi>2h 14m</bdi></div></div><span class="chip" style="background:#FF2D78">Top 4%</span></div>
+<div class="app"><div class="tile" style="background:linear-gradient(45deg,#F9CE34,#EE2A7B 50%,#6228D7)">Ig</div><div><b>Instagram</b><div class="bar"><i style="--w:36%;--c:#FF4FA3"></i><bdi>48m</bdi></div></div><span class="chip" style="background:#FF6A2B">Top 22%</span></div>
+<div class="app"><div class="tile" style="background:#F03">Yt</div><div><b>YouTube</b><div class="bar"><i style="--w:29%;--c:#FF7A3D"></i><bdi>39m</bdi></div></div><span class="chip" style="background:rgba(255,197,61,.16);color:#FFC53D">Top 48%</span></div>
+<div class="dock"><span class="on"><span class="ms" aria-hidden="true">home</span>Home</span><span><span class="ms" aria-hidden="true">military_tech</span>Badges</span><span><span class="ms" aria-hidden="true">leaderboard</span>League</span><span><span class="ms" aria-hidden="true">person</span>You</span></div>
+</div>
+<figcaption>Sample phone. Yours could be better, statistically.</figcaption>
+</figure>
+</section>
+
+<section class="wrap section">
+<h2>A number you can argue with</h2>
+<div class="features">
+<article class="feature wide">
+<div><span class="ms" aria-hidden="true">local_fire_department</span>
+<h3>One score, five levels of done</h3>
+<p>It runs on your daily average for the past week. Four hours a day lands you around 63, and opening apps more than 150 times a day costs you another five. Each app gets its own percentile too, so you can be Mild overall and still make the top 10% for the one app you don&#x27;t talk about.</p></div>
+<ol class="scale">
+<li style="--c:#37E39F">Monk <span>0 to 20</span></li>
+<li style="--c:#B6E35A">Mild <span>21 to 40</span></li>
+<li style="--c:#FFC53D">Medium <span>41 to 60</span></li>
+<li style="--c:#FF6A2B">Well done <span>61 to 80</span></li>
+<li style="--c:#FF2D78">Fully cooked <span>81 to 100</span></li>
+</ol>
+</article>
+<article class="feature">
+<div><span class="ms" aria-hidden="true">military_tech</span>
+<h3>Twelve badges, most of them accusations</h3>
+<p>Night Owl means you spent over an hour on your phone after midnight this week. Touch Grass takes a full day under an hour, which is harder than it sounds.</p></div>
+<ul class="orbs">
+<li><span style="--c:#B86CFF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg></span>Night Owl</li>
+<li><span style="--c:#FF2D78"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18"/><path d="m8 7 4-4 4 4M8 17l4 4 4-4"/></svg></span>Doomscroller</li>
+<li><span style="--c:#FFC53D"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12z"/></svg></span>Speedrunner</li>
+<li><span style="--c:#37E39F"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M7 21c0-4.5 1-8.5 3.5-12M12 21V5M17 21c0-4.5-1-8.5-3.5-12"/></svg></span>Touch Grass</li>
+</ul>
+</article>
+<article class="feature">
+<div><span class="ms" aria-hidden="true">leaderboard</span>
+<h3>A league you win by doing less</h3>
+<p>Every week you&#x27;re grouped with up to 29 strangers under made-up names. Lowest screen time wins. You may lose to an otter.</p></div>
+<ol class="league">
+<li><span>1</span><span class="disc" style="background:linear-gradient(135deg,#37E39F,#5EDBD2)" aria-hidden="true">SO</span><bdi>Salty Octopus</bdi><time datetime="PT1H28M"><bdi>1h 28m</bdi></time></li>
+<li><span>10</span><span class="disc" style="background:linear-gradient(135deg,#C6FF4F,#37E39F)" aria-hidden="true">SO</span><bdi>Sleepy Otter</bdi><time datetime="PT3H58M"><bdi>3h 58m</bdi></time></li>
+<li class="me"><span>11</span><span class="disc" style="background:linear-gradient(135deg,#37E39F,#5EDBD2)" aria-hidden="true">CT</span><span><bdi>Caffeinated Tapir</bdi> <em>you</em></span><time datetime="PT4H5M"><bdi>4h 5m</bdi></time></li>
+</ol>
+</article>
+</div>
+</section>
+
+<section class="wrap section" id="privacy">
+<h2>Nosy about your apps. Not about you.</h2>
+<ul class="facts">
+<li><b>What we collect</b><span>Which apps you used, how long each was open, how many times you opened it, your time zone, and a random ID the app makes up.</span></li>
+<li><b>What we never see</b><span>Your messages, notifications, contacts, precise location, or anything you do inside an app.</span></li>
+<li><b>What it&#x27;s for</b><span>Working out your score, percentiles and league rank. We don&#x27;t show ads or sell your data.</span></li>
+<li><b>What others see</b><span>People in your league see a made-up name, your rank and your average screen time. Your list of apps stays out of it.</span></li>
+<li><b>How it goes away</b><span>Daily records are deleted after 90 days, or as soon as you tap Delete my data. Uninstalling doesn&#x27;t delete them, so tap first.</span></li>
+</ul>
+<p class="more"><a href="privacy.html">Read the full privacy policy</a></p>
+</section>
+
+<section class="wrap section" id="faq">
+<h2>Fair questions</h2>
+<div class="faq">
+<details><summary>Is there an iPhone version?<span class="ms" aria-hidden="true">expand_more</span></summary><p>No, and we don&#x27;t have a date for one. Apple doesn&#x27;t let apps send per-app screen time off the phone, and that&#x27;s the thing we compare.</p></details>
+<details><summary>Why does it need Usage access?<span class="ms" aria-hidden="true">expand_more</span></summary><p>Android keeps a log of how long each app was open, and Usage access is the switch that lets COOKED read it. You turn it on in Settings and can turn it off the same way. If you&#x27;d like to look around first, demo mode shows you a made-up person&#x27;s phone.</p></details>
+<details><summary>What exactly gets uploaded?<span class="ms" aria-hidden="true">expand_more</span></summary><p>For each app and each day: its package name (like com.instagram.android), the seconds it was open, and the number of times you opened it. Your time zone and random ID go along with that. The first upload can include the past seven days. The hour-by-hour data behind badges like Night Owl stays on your phone.</p></details>
+<details><summary>How do I delete my data?<span class="ms" aria-hidden="true">expand_more</span></summary><p>Open COOKED, go to You, and tap Delete my data. Do it before you uninstall, because the app is the only thing that knows your ID. <a href="delete.html">Here are the full steps</a>.</p></details>
+<details><summary>Why do some percentiles say “est.”?<span class="ms" aria-hidden="true">expand_more</span></summary><p>Fewer than 50 people have data for that app so far, so your ranking leans on our own estimate of typical use. Read it as a decent guess. The tag disappears once enough real people turn up.</p></details>
+<details><summary>Is it free?<span class="ms" aria-hidden="true">expand_more</span></summary><p>Yes. There are no ads and there&#x27;s nothing to buy. The whole thing was built in one evening, which kept the budget under control.</p></details>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<nav class="links" aria-label="Footer"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a><a href="delete.html">Delete my data</a></nav>
+<p>COOKED isn&#x27;t affiliated with TikTok, Instagram, YouTube or any other app it counts. Those names belong to their owners.</p>
+<nav class="langs" aria-labelledby="langs">
+<h2 id="langs">Language</h2>
+<ul>
+<li><a href="en/" hreflang="en" lang="en" dir="ltr" data-locale="en" aria-current="true">English</a></li>
+<li><a href="es/" hreflang="es" lang="es" dir="ltr" data-locale="es">Español</a></li>
+<li><a href="ru/" hreflang="ru" lang="ru" dir="ltr" data-locale="ru">Русский</a></li>
+<li><a href="fr/" hreflang="fr" lang="fr" dir="ltr" data-locale="fr">Français</a></li>
+<li><a href="de/" hreflang="de" lang="de" dir="ltr" data-locale="de">Deutsch</a></li>
+<li><a href="pt/" hreflang="pt" lang="pt" dir="ltr" data-locale="pt">Português</a></li>
+<li><a href="it/" hreflang="it" lang="it" dir="ltr" data-locale="it">Italiano</a></li>
+<li><a href="nl/" hreflang="nl" lang="nl" dir="ltr" data-locale="nl">Nederlands</a></li>
+<li><a href="pl/" hreflang="pl" lang="pl" dir="ltr" data-locale="pl">Polski</a></li>
+<li><a href="uk/" hreflang="uk" lang="uk" dir="ltr" data-locale="uk">Українська</a></li>
+<li><a href="tr/" hreflang="tr" lang="tr" dir="ltr" data-locale="tr">Türkçe</a></li>
+<li><a href="ar/" hreflang="ar" lang="ar" dir="rtl" data-locale="ar">العربية</a></li>
+<li><a href="hi/" hreflang="hi" lang="hi" dir="ltr" data-locale="hi">हिन्दी</a></li>
+<li><a href="id/" hreflang="id" lang="id" dir="ltr" data-locale="id">Bahasa Indonesia</a></li>
+<li><a href="zh/" hreflang="zh" lang="zh-Hans" dir="ltr" data-locale="zh">中文</a></li>
+<li><a href="ja/" hreflang="ja" lang="ja" dir="ltr" data-locale="ja">日本語</a></li>
+<li><a href="ko/" hreflang="ko" lang="ko" dir="ltr" data-locale="ko">한국어</a></li>
+<li><a href="vi/" hreflang="vi" lang="vi" dir="ltr" data-locale="vi">Tiếng Việt</a></li>
+<li><a href="th/" hreflang="th" lang="th" dir="ltr" data-locale="th">ไทย</a></li>
+<li><a href="he/" hreflang="he" lang="he" dir="rtl" data-locale="he">עברית</a></li>
+</ul>
+</nav>
+</div>
+</footer>
+<script>
+document.querySelector('.langs').addEventListener('click',function(e){
+var a=e.target.closest('[data-locale]');
+if(a)try{localStorage.setItem('locale',a.dataset.locale)}catch(e){}
+});
+</script>
+</body>
+</html>
